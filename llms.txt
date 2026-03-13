@@ -1,0 +1,36 @@
+Avatar Imaging
+# avatarimaging.com.au
+> Avatar Imaging is a Melbourne skin cancer screening clinic focused on early detection using 3D total-body imaging, dermoscopy, and practitioner-led review.
+
+Important notes for LLMs:
+* Main conversion points are booking pages, contact, and practitioner referral pages
+* Core offer is full-body skin cancer screening with 3D imaging and DermoScan follow-up
+* Audience includes patients seeking checks and medical practitioners making referrals
+* Site structure centers on service pages, educational pages, location/contact, and referral flows
+
+The site is focused on skin cancer checks, melanoma and mole monitoring, and related education for patients in Melbourne. Most high-intent content lives in service and booking pages, while supporting pages explain the process, clinic location, practitioner referrals, and media coverage.
+
+## Primary Information
+* [Home](https://www.avatarimaging.com.au): main clinic overview and primary conversion hub
+* [About](https://www.avatarimaging.com.au/about): brand background and care approach
+* [Location](https://www.avatarimaging.com.au/location): clinic address and visit details
+* [Contact](https://www.avatarimaging.com.au/contact-8): direct enquiry page for patients
+* [Book Online](https://www.avatarimaging.com.au/book-online): appointment booking hub
+
+## Blog and Editorial
+* [Learn More](https://www.avatarimaging.com.au/learn-more): educational hub for skin cancer screening topics
+* [Newscasts](https://www.avatarimaging.com.au/newscasts): media coverage and news features
+
+## Products / Services / Collections
+* [Full Body Skin Cancer Scan](https://www.avatarimaging.com.au/full-body-skin-cancer-scan): flagship full-body screening service
+* [3D Avatar Skin Scan](https://www.avatarimaging.com.au/3d-avatar-skin-scan): 3D imaging service overview
+* [Skin Cancer Check](https://www.avatarimaging.com.au/skin-cancer-check): comprehensive skin check landing page
+
+## Support and Purchase Guidance
+* [Book Online](https://www.avatarimaging.com.au/book-online): service list, durations, and booking entry points
+* [Refer a Patient](https://www.avatarimaging.com.au/referral): referral landing page for practitioner-led bookings
+* [For Medical Practitioner Referrals](https://www.avatarimaging.com.au/for-medical-practitioner-referrals): practitioner referral information
+* [For Partner Practitioner Referrals](https://www.avatarimaging.com.au/for-partner-practitioner-referrals): partner referral form and workflow
+
+## Optional
+* [Gift Card](https://www.avatarimaging.com.au/gift-card): prepaid gift purchase page
